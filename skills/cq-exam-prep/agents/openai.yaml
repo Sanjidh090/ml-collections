@@ -1,0 +1,4 @@
+interface:
+  display_name: "CQ Exam Prep"
+  short_description: "Plan full exam questions and learn step by step in Bangla"
+  default_prompt: "Use $cq-exam-prep to choose three complete questions from my papers and teach the first part in Bangla with English exam answers."
